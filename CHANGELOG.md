@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.32.1
+
+### Patch Changes
+
+- [#89](https://github.com/itc-labs/react-ui/pull/89) [`50fe6aa`](https://github.com/itc-labs/react-ui/commit/50fe6aa2c5161799d6a3646a382e9b9a33577915) Thanks [@vungbt](https://github.com/vungbt)! - Switch: the unchecked track uses the `line` token instead of `sidebar`, so it stays visible when a theme sets the sidebar to the same color as the surface (the white thumb disappeared on white sidebars).
+
 ## 0.32.0
 
 ### Minor Changes
