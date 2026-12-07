@@ -37,7 +37,7 @@ export function Switch({
         {...props}
         id={controlId}
         className={cn(
-          'inline-flex h-6 w-10 shrink-0 items-center rounded-full border border-control-border bg-sidebar p-0.5 transition-colors data-[state=checked]:border-accent data-[state=checked]:bg-accent focus-visible:outline-offset-2 disabled:cursor-not-allowed disabled:opacity-50',
+          'inline-flex h-6 w-10 shrink-0 items-center rounded-full border border-control-border bg-line p-0.5 transition-colors data-[state=checked]:border-accent data-[state=checked]:bg-accent focus-visible:outline-offset-2 disabled:cursor-not-allowed disabled:opacity-50',
           focusRingClassName,
           classNames?.control,
           className,
